@@ -2,6 +2,8 @@
 
 Record how each key on your keyboard sounds, then let the app guess what you type from the sound alone.
 
+**[Live demo →](https://sarbull.github.io/keystroke-ear/keystroke-ear.html)**
+
 Keystroke Ear is a single HTML file with no dependencies and no build step. It listens through your microphone, saves the click of every key you press together with the key's name, and then uses those recordings to recognise keys by ear.
 
 ## Run it
@@ -15,7 +17,7 @@ The microphone only works in a secure context, so open the page one of these way
   python3 -m http.server 8765
   ```
 
-- **Online:** enable GitHub Pages for this repository and open the page over HTTPS.
+- **Online:** open the [live demo](https://sarbull.github.io/keystroke-ear/keystroke-ear.html), served by GitHub Pages over HTTPS.
 
 Safari may block the microphone for files opened directly from disk. Use the local server instead.
 
